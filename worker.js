@@ -1,5 +1,12 @@
 export default {
   async fetch(req, env) {
+    export default {
+  async fetch(req, env) {
+    const u = new URL(req.url);
+    if (u.pathname === "/ulash") {
+    ...
+    }
+    if (req.headers.get(...
     if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.SECRET)
       return new Response("ok");
     const { message: m } = await req.json();
